@@ -31,6 +31,7 @@ At UEF, I worked as a Teaching Assistant for the following master's courses:
 - 3621688: Artificial Intelligence, Autumn Semester 2024
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper has been accepted to AAAI 2027!
 - *2026.11*: &nbsp;🎉🎉 One journal paper has been accepted to Pattern Recognition!
 - *2026.09*: &nbsp;🎉🎉 One paper has been accepted to NeurIPS 2026!
 - *2026.06*: &nbsp;🎉🎉 One paper has been accepted to ICML-AI4Law 2026!
