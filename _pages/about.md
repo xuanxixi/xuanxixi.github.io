@@ -22,7 +22,7 @@ Hi 👋, I am a Doctoral Researcher at the University of Eastern Finland (UEF), 
 My research interests include speech and language processing, large language models, speech deepfake detection and source tracing, speaker recognition, audio forensics, and computational social science.
 
 # 🏛️ Research Experience
-- 2027, Visiting Scholar, Beckman Institute, University of Illinois Urbana-Champaign, Urbana, IL, USA.
+- 2027.01, Visiting Scholar, Beckman Institute, University of Illinois Urbana-Champaign, Urbana, IL, USA.
 - *2024.08 - 2027.08*, PhD Student, School of Computing, University of Eastern Finland, Joensuu, Finland.
 - *2023 - 2025*, P/T Senior Research Assistant, Department of Linguistics and Translation, City University of Hong Kong, Hong Kong SAR, China.
 
